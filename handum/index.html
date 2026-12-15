@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Handum · Your 2026 Gallery Wrapped</title>
+    <meta name="description" content="Handum turns your photos and videos into a playful story you can share with one link. A project by Sharina Adem, in development.">
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Caveat:wght@700&family=DM+Sans:wght@400;500;600&family=Space+Mono:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="wrap topbar-inner">
+            <a href="#top" class="brand" aria-label="Handum home">
+                <span class="l1">h</span><span class="l2">a</span><span class="l3">n</span><span class="l4">d</span><span class="l5">u</span><span class="l6">m</span>
+            </a>
+            <nav aria-label="Page sections">
+                <ul class="nav-links">
+                    <li><a href="#how">How it works</a></li>
+                    <li><a href="#locked">Privacy</a></li>
+                    <li><a href="#faq">Good to know</a></li>
+                    <li><a href="#stack">Stack</a></li>
+                </ul>
+            </nav>
+            <a class="btn btn-paper btn-small" href="https://sharinaadem.github.io/personal-portfolio/#projects">Portfolio</a>
+        </div>
+    </header>
+
+    <main id="top">
+        <section class="hero" aria-labelledby="hero-title">
+            <span class="blob blob-pink" aria-hidden="true"></span>
+            <span class="blob blob-sky" aria-hidden="true"></span>
+            <div class="wrap hero-inner">
+                <div class="hero-copy">
+                    <p class="pill">In development · Your 2026 Gallery Wrapped</p>
+                    <h1 id="hero-title" class="wordmark">
+                        <span class="l1">h</span><span class="l2">a</span><span class="l3">n</span><span class="l4">d</span><span class="l5">u</span><span class="l6">m</span>
+                    </h1>
+                    <p class="tagline">Memory lane · 2026 wrapped</p>
+                    <p class="lead">Pick your months, drop in your photos and videos, and Handum turns them into a playful story you can share with one link.</p>
+                    <div class="actions">
+                        <a class="btn btn-coral" href="#how">How it works <span aria-hidden="true">→</span></a>
+                        <a class="btn btn-paper" href="#locked">How it stays private</a>
+                    </div>
+                    <p class="facts">Encrypted in your browser · No account needed · Not deployed yet</p>
+                </div>
+                <div class="hero-art">
+                    <p class="hand">Meet Dum!</p>
+                    <img src="assets/mascot-dum.svg" alt="Dum, the Handum mascot: a smiling polaroid with googly eyes" width="240" height="260">
+                </div>
+            </div>
+        </section>
+
+        <section id="how" class="section" aria-labelledby="how-title">
+            <div class="wrap">
+                <p class="kicker">3 easy steps</p>
+                <h2 id="how-title">How it works</h2>
+                <ol class="steps">
+                    <li class="step step-sky">
+                        <span class="step-no">1</span>
+                        <h3>Pick your months</h3>
+                        <p>Tap the months that mattered this year. Add the exact dates if you like.</p>
+                    </li>
+                    <li class="step step-sun">
+                        <span class="step-no">2</span>
+                        <h3>Fill them with photos</h3>
+                        <p>Add photos or short videos to each month, plus a caption. Your draft stays on your phone.</p>
+                    </li>
+                    <li class="step step-mint">
+                        <span class="step-no">3</span>
+                        <h3>Generate and share</h3>
+                        <p>Handum turns it into a story. Send one link and your friends tap through it.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="locked" class="locked" aria-labelledby="locked-title">
+            <div class="wrap locked-inner">
+                <span class="lock-badge" aria-hidden="true">🔒</span>
+                <div>
+                    <h2 id="locked-title">Your photos are locked</h2>
+                    <p>Photos, videos, captions and names are encrypted in your browser before they leave your phone. The key lives only in your link, so not even the server can see them.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="section" aria-labelledby="faq-title">
+            <div class="wrap faq">
+                <div>
+                    <p class="kicker">Questions</p>
+                    <h2 id="faq-title">Good to know</h2>
+                </div>
+                <div class="faq-list">
+                    <details>
+                        <summary>What is Handum?</summary>
+                        <p>A "2026 Wrapped" for your own gallery. <em>Handum</em> means memory in Bisaya.</p>
+                    </details>
+                    <details>
+                        <summary>Do I need an account?</summary>
+                        <p>No. There are no accounts or passwords. Your draft is saved on your device, and after you generate you get a share link plus a private manage link.</p>
+                    </details>
+                    <details>
+                        <summary>Who can watch my Handum?</summary>
+                        <p>Anyone you give the link to, so share it like you would a private photo album.</p>
+                    </details>
+                    <details>
+                        <summary>What about the people in my photos?</summary>
+                        <p>Only share photos you have the right to share, and make sure the people in them are OK with it. You confirm this before generating.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section id="stack" class="section section-cream" aria-labelledby="stack-title">
+            <div class="wrap">
+                <p class="kicker">Stack</p>
+                <h2 id="stack-title">What it's built with</h2>
+                <ul class="tags">
+                    <li>Next.js</li><li>TypeScript</li><li>Tailwind CSS</li><li>Supabase</li><li>WebCrypto (AES-256-GCM)</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="wrap footer-inner">
+            <p class="hand">Salamat sa handum!</p>
+            <p>A project by Sharina Adem · <a href="https://sharinaadem.github.io/personal-portfolio/#projects">Back to portfolio</a></p>
+        </div>
+    </footer>
+</body>
+</html>

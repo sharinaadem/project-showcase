@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHARMS · Community and Homeowner Association Records Management System</title>
+    <meta name="description" content="CHARMS is the operating record for a private village association. A project by Sharina Adem.">
+    <link rel="icon" href="assets/charms-mark.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="wrap topbar-inner">
+            <a href="#top" class="brand">
+                <img src="assets/charms-logo.svg" alt="CHARMS" width="150" height="38">
+            </a>
+            <nav aria-label="Page sections">
+                <ul class="nav-links">
+                    <li><a href="https://charms-staging.vercel.app/">Open the app</a></li>
+                    <li><a href="#records">Records</a></li>
+                    <li><a href="#audiences">Who it's for</a></li>
+                    <li><a href="#stack">Stack</a></li>
+                </ul>
+            </nav>
+            <a class="btn btn-secondary btn-small" href="https://sharinaadem.github.io/personal-portfolio/#projects">Portfolio</a>
+        </div>
+    </header>
+
+    <main id="top">
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="wrap hero-inner">
+                <div class="hero-copy">
+                    <p class="chip">Staging release · HOA records</p>
+                    <h1 id="hero-title">The operating record for a private village association.</h1>
+                    <p class="lead">CHARMS keeps resident registration, property payment status, monthly maintenance dues, office expenditure and official community notices in one place.</p>
+                    <div class="actions">
+                        <a class="btn btn-primary" href="https://charms-staging.vercel.app/">Open the app <span aria-hidden="true">→</span></a>
+                        <a class="btn btn-ghost" href="#audiences">Who it's for</a>
+                    </div>
+                    <p class="facts">Desktop ledger for the HOA office · Read-only portal for homeowners · Works on phones</p>
+                </div>
+                <div class="hero-art">
+                    <img src="assets/community.svg" alt="Illustration of a community of homes" width="640" height="480">
+                </div>
+            </div>
+        </section>
+
+        <section id="records" class="section" aria-labelledby="records-title">
+            <div class="wrap">
+                <p class="kicker">Records</p>
+                <h2 id="records-title">Everything the HOA office keeps</h2>
+                <div class="grid">
+                    <article class="card"><span class="dot dot-res" aria-hidden="true"></span><h3>Residents</h3><p>Homeowners registered with their household members, optional vehicles and optional pets.</p></article>
+                    <article class="card"><span class="dot dot-lot" aria-hidden="true"></span><h3>Blocks and lots</h3><p>Each property and its payment status, so the office can see where every lot stands.</p></article>
+                    <article class="card"><span class="dot dot-due" aria-hidden="true"></span><h3>Monthly dues</h3><p>Maintenance dues billed each month, with exact amounts and dates that are easy to scan.</p></article>
+                    <article class="card"><span class="dot dot-exp" aria-hidden="true"></span><h3>Expenses</h3><p>Water, electricity, salary and maintenance expenses, paid by cash or check.</p></article>
+                    <article class="card"><span class="dot dot-not" aria-hidden="true"></span><h3>Notices</h3><p>Official community announcements posted by the office for every homeowner to read.</p></article>
+                    <article class="card"><span class="dot dot-aud" aria-hidden="true"></span><h3>One source of truth</h3><p>The HOA office is the authoritative source of resident records. Profile changes go through the office in person.</p></article>
+                </div>
+            </div>
+        </section>
+
+        <section id="audiences" class="section section-sub" aria-labelledby="audiences-title">
+            <div class="wrap">
+                <p class="kicker">Who it's for</p>
+                <h2 id="audiences-title">Two views, one record</h2>
+                <div class="audiences">
+                    <article class="audience">
+                        <h3>HOA office admins</h3>
+                        <p>A dense desktop ledger built for fast scanning. Admins register homeowners, track dues and payment status, log expenses and post notices.</p>
+                    </article>
+                    <article class="audience">
+                        <h3>Village homeowners</h3>
+                        <p>A calm, high-contrast portal that works on phones. Homeowners sign in with emailed credentials to check announcements, monthly dues and their registered household, vehicle and pet records.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="stack" class="section section-brand" aria-labelledby="stack-title">
+            <div class="wrap">
+                <p class="kicker">Stack</p>
+                <h2 id="stack-title">What it's built with</h2>
+                <ul class="tags">
+                    <li>Nuxt</li><li>Vue</li><li>Tailwind CSS</li><li>Pinia</li><li>NestJS</li><li>Prisma</li><li>PostgreSQL</li><li>Socket.IO</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="wrap footer-inner">
+            <p><strong>CHARMS</strong> · A project by Sharina Adem</p>
+            <a href="https://sharinaadem.github.io/personal-portfolio/#projects">Back to portfolio</a>
+        </div>
+    </footer>
+</body>
+</html>
