@@ -1,0 +1,57 @@
+/* Shared by every project page. Each page sets its own colors and fonts. */
+@font-face { font-family: "Montserrat"; src: url("fonts/montserrat.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Public Sans"; src: url("fonts/public-sans.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Fraunces"; src: url("fonts/fraunces.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Oswald"; src: url("fonts/oswald.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("fonts/inter.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "DM Sans"; src: url("fonts/dm-sans.woff2") format("woff2"); font-weight: 100 1000; font-display: swap; }
+@font-face { font-family: "Handum Hand"; src: url("fonts/caveat.woff2") format("woff2"); font-weight: 700; font-display: swap; size-adjust: 128%; }
+@font-face { font-family: "Adem Soft"; src: url("fonts/adem-soft.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Figtree"; src: url("fonts/figtree.woff2") format("woff2"); font-weight: 300 900; font-display: swap; }
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 var(--text), system-ui, sans-serif; overflow-x: clip; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+h1, h2, h3 { font-family: var(--head), sans-serif; text-wrap: balance; }
+p { text-wrap: pretty; }
+img, svg { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+button { font: inherit; color: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 6px; }
+
+.wrap { width: min(100% - 48px, 1120px); margin-inline: auto; }
+.sample { margin-top: 16px; font-size: 14px; color: var(--soft); }
+
+/* Header: the project's logo, then the way back. */
+.top { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 76px; }
+.top > a:first-child { display: flex; align-items: center; gap: 10px; min-height: 44px; text-decoration: none; }
+.back { display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; text-decoration: underline transparent; text-underline-offset: 6px; transition: text-decoration-color 0.25s ease; }
+
+.button { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 26px; border: 0; border-radius: var(--round); background: var(--accent); color: var(--on-accent); font-weight: 600; text-decoration: none; transition: background-color 0.25s ease, transform 0.25s ease; }
+.button:active { transform: scale(0.98); }
+
+/* Last band: what it's built with, who made it, where to go next. */
+.end { padding: 72px 0 40px; }
+.end h2 { font-size: 20px; }
+.end .stack { margin-top: 6px; max-width: 60ch; }
+.end nav { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 28px; margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 16px; }
+.end nav a { display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: 6px; }
+
+/* Large screens settle into place as they scroll in, where the browser supports it. */
+@supports (animation-timeline: view()) {
+  .settle { animation: settle linear both; animation-timeline: view(); animation-range: entry 0% cover 34%; }
+  @keyframes settle { from { transform: scale(0.93); } }
+}
+
+@media (hover: hover) { .back:hover { text-decoration-color: currentColor; } }
+@media (max-width: 720px) {
+  body { font-size: 16px; }
+  .wrap { width: calc(100% - 40px); }
+  .top { min-height: 64px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

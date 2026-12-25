@@ -1,14 +1,18 @@
 # Project Showcase
 
-Static landing pages for my projects, linked from the projects section of my [portfolio](https://sharinaadem.github.io/personal-portfolio/).
+A page for each project on my portfolio, [sharinaadem.dev](https://sharinaadem.dev).
 
-| Project | Page |
-| --- | --- |
-| Sulti, pitch practice for student founders (in development) | https://sharinaadem.github.io/project-showcase/sulti/ |
-| Handum, a 2026 Gallery Wrapped (in development) | https://sharinaadem.github.io/project-showcase/handum/ |
-| CHARMS, HOA records management | https://sharinaadem.github.io/project-showcase/charms/ |
-| Tambong, university attendance platform | https://sharinaadem.github.io/project-showcase/tambong/ |
+| Project | Page | App |
+| --- | --- | --- |
+| CHARMS, records for a homeowners association | [charms](https://sharinaadem.github.io/project-showcase/charms/) | [Test version](https://charms-staging.vercel.app/) |
+| Tambong, QR attendance for campus events | [tambong](https://sharinaadem.github.io/project-showcase/tambong/) | [Open](https://attendance-system-vue-silk.vercel.app) |
+| Sulti, pitch practice for student founders | [sulti](https://sharinaadem.github.io/project-showcase/sulti/) | In development |
+| Handum, a year of photos as one story | [handum](https://sharinaadem.github.io/project-showcase/handum/) | [Open](https://handum.vercel.app/) |
 
-Each page is plain HTML and CSS in its project's own brand colors, fonts and logo. Hosted on GitHub Pages from `main`, root.
+Plain HTML and CSS, no build step. `base.css` holds what the pages share; each project's `style.css` holds its own colors, fonts and layout. Hosted on GitHub Pages from `main`.
 
-**Author:** Sharina Adem
+All screenshots use made-up sample data.
+
+## Fonts
+
+Montserrat, Public Sans, Fraunces, Oswald, Inter, DM Sans, Caveat and Figtree, plus Adem Soft (a modified Kalnia). All under the SIL Open Font License 1.1.

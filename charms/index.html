@@ -1,101 +1,86 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CHARMS · Community and Homeowner Association Records Management System</title>
-    <meta name="description" content="CHARMS is the operating record for a private village association. A project by Sharina Adem.">
-    <link rel="icon" href="assets/charms-mark.svg" type="image/svg+xml">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CHARMS, records for a homeowners association</title>
+  <meta name="description" content="CHARMS keeps a homeowners association's residents, lots, dues, repairs and notices in one record. A project by Sharina Adem.">
+  <meta property="og:title" content="CHARMS, records for a homeowners association">
+  <meta property="og:image" content="https://sharinaadem.github.io/project-showcase/charms/assets/ledger.webp">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="assets/charms-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../base.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header class="topbar">
-        <div class="wrap topbar-inner">
-            <a href="#top" class="brand">
-                <img src="assets/charms-logo.svg" alt="CHARMS" width="150" height="38">
-            </a>
-            <nav aria-label="Page sections">
-                <ul class="nav-links">
-                    <li><a href="https://charms-staging.vercel.app/">Open the app</a></li>
-                    <li><a href="#records">Records</a></li>
-                    <li><a href="#audiences">Who it's for</a></li>
-                    <li><a href="#stack">Stack</a></li>
-                </ul>
-            </nav>
-            <a class="btn btn-secondary btn-small" href="https://sharinaadem.github.io/personal-portfolio/#projects">Portfolio</a>
+  <header class="wrap top">
+    <a href="./"><img src="assets/charms-logo.svg" alt="CHARMS" width="142" height="36"></a>
+    <a class="back" href="https://sharinaadem.dev/#work">All work</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <h1>One trusted record for a homeowners association</h1>
+        <p>The office keeps the ledger. Homeowners see their own part of it, on any phone.</p>
+        <a class="button" href="https://charms-staging.vercel.app/">Open the app</a>
+        <small>Test version. You need an account to sign in.</small>
+      </div>
+      <div class="wrap street">
+        <!-- The app's own street drawing, standing on the window. -->
+        <svg viewBox="8 196 624 214" role="img" aria-label="A row of village homes">
+          <path class="t" d="M52 346 124 280 196 346z"/><path class="w" d="M66 346h116v62H66z"/><path d="M110 408v-32h28v32"/><path class="b" d="M148 360h20v20h-20z"/>
+          <path d="M350 246v-44h20v64"/><path class="t" d="M200 296 300 200 400 296z"/><path class="w" d="M218 296h164v112H218z"/><path d="M280 408v-52h40v52"/><path class="b" d="M236 318h26v26h-26zM338 318h26v26h-26z"/>
+          <path class="t" d="M404 332 474 266 544 332z"/><path class="w" d="M416 332h116v76H416z"/><path d="M458 408v-34h30v34"/><path class="b" d="M500 348h18v18h-18z"/>
+          <path d="M580 408v-54"/><circle class="t" cx="580" cy="320" r="34"/><path d="M580 346v-22M580 332l-12-12M580 328l12-10"/><path class="t" d="M14 408a22 22 0 0 1 44 0z"/>
+        </svg>
+        <img class="ledger" src="assets/ledger.webp" width="2000" height="1250" fetchpriority="high" alt="The office's Homeowners page: 21 residents, 71 percent paid, with a card for each home showing its lot and monthly dues.">
+      </div>
+      <p class="wrap sample">Screens show sample data.</p>
+    </section>
+
+    <section class="wrap who" aria-labelledby="who">
+      <h2 id="who">Who does what</h2>
+      <table>
+        <thead><tr><th scope="col"><span class="hide">Record</span></th><th scope="col">Office staff</th><th scope="col">Homeowner</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><i style="--c:#0B8FA3"></i>Residents</th><td>Registers owners, household members, vehicles and pets</td><td>Checks their own profile</td></tr>
+          <tr><th scope="row"><i style="--c:#1EA0F0"></i>Blocks and lots</th><td>Sets each lot’s type and owner</td><td>Sees their lot</td></tr>
+          <tr><th scope="row"><i style="--c:#1FAA6B"></i>Monthly dues</th><td>Bills the month and records payments</td><td>Sees what’s paid and what’s due</td></tr>
+          <tr><th scope="row"><i style="--c:#F58220"></i>Repairs</th><td>Moves each request to done</td><td>Sends a request</td></tr>
+          <tr><th scope="row"><i style="--c:#F24A8B"></i>Announcements</th><td>Writes and publishes</td><td>Reads and acknowledges</td></tr>
+          <tr><th scope="row"><i style="--c:#E5334A"></i>Expenses</th><td>Logs spending and issues receipts</td><td class="none">Office only</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="phones">
+      <div class="wrap">
+        <div>
+          <h2>Calm on the homeowner’s side</h2>
+          <p>Dues, notices and repair requests, in large readable type. Profiles are read-only: changes go through the office.</p>
         </div>
-    </header>
+        <img src="assets/portal.webp" width="585" height="1170" loading="lazy" alt="Homeowner portal on a phone, showing Block 1, Lot 4 and a paid monthly assessment of 1,500 pesos.">
+        <img src="assets/bulletins.webp" width="585" height="1170" loading="lazy" alt="Official Bulletins on a phone, with a pinned water interruption notice and an Acknowledge button.">
+      </div>
+    </section>
 
-    <main id="top">
-        <section class="hero" aria-labelledby="hero-title">
-            <div class="wrap hero-inner">
-                <div class="hero-copy">
-                    <p class="chip">Staging release · HOA records</p>
-                    <h1 id="hero-title">The operating record for a private village association.</h1>
-                    <p class="lead">CHARMS keeps resident registration, property payment status, monthly maintenance dues, office expenditure and official community notices in one place.</p>
-                    <div class="actions">
-                        <a class="btn btn-primary" href="https://charms-staging.vercel.app/">Open the app <span aria-hidden="true">→</span></a>
-                        <a class="btn btn-ghost" href="#audiences">Who it's for</a>
-                    </div>
-                    <p class="facts">Desktop ledger for the HOA office · Read-only portal for homeowners · Works on phones</p>
-                </div>
-                <div class="hero-art">
-                    <img src="assets/community.svg" alt="Illustration of a community of homes" width="640" height="480">
-                </div>
-            </div>
-        </section>
+    <section class="wrap trust" aria-labelledby="trust">
+      <h2 id="trust">Why the record can be trusted</h2>
+      <ul>
+        <li><h3>Payments are never deleted</h3><p>A wrong one is voided with a reason and stays in the history.</p></li>
+        <li><h3>No emailed passwords</h3><p>New accounts start from a one-time link that expires in 72 hours.</p></li>
+        <li><h3>Changes leave a trail</h3><p>Sign-ins and edits are logged for the IT admin to review.</p></li>
+      </ul>
+    </section>
+  </main>
 
-        <section id="records" class="section" aria-labelledby="records-title">
-            <div class="wrap">
-                <p class="kicker">Records</p>
-                <h2 id="records-title">Everything the HOA office keeps</h2>
-                <div class="grid">
-                    <article class="card"><span class="dot dot-res" aria-hidden="true"></span><h3>Residents</h3><p>Homeowners registered with their household members, optional vehicles and optional pets.</p></article>
-                    <article class="card"><span class="dot dot-lot" aria-hidden="true"></span><h3>Blocks and lots</h3><p>Each property and its payment status, so the office can see where every lot stands.</p></article>
-                    <article class="card"><span class="dot dot-due" aria-hidden="true"></span><h3>Monthly dues</h3><p>Maintenance dues billed each month, with exact amounts and dates that are easy to scan.</p></article>
-                    <article class="card"><span class="dot dot-exp" aria-hidden="true"></span><h3>Expenses</h3><p>Water, electricity, salary and maintenance expenses, paid by cash or check.</p></article>
-                    <article class="card"><span class="dot dot-not" aria-hidden="true"></span><h3>Notices</h3><p>Official community announcements posted by the office for every homeowner to read.</p></article>
-                    <article class="card"><span class="dot dot-aud" aria-hidden="true"></span><h3>One source of truth</h3><p>The HOA office is the authoritative source of resident records. Profile changes go through the office in person.</p></article>
-                </div>
-            </div>
-        </section>
-
-        <section id="audiences" class="section section-sub" aria-labelledby="audiences-title">
-            <div class="wrap">
-                <p class="kicker">Who it's for</p>
-                <h2 id="audiences-title">Two views, one record</h2>
-                <div class="audiences">
-                    <article class="audience">
-                        <h3>HOA office admins</h3>
-                        <p>A dense desktop ledger built for fast scanning. Admins register homeowners, track dues and payment status, log expenses and post notices.</p>
-                    </article>
-                    <article class="audience">
-                        <h3>Village homeowners</h3>
-                        <p>A calm, high-contrast portal that works on phones. Homeowners sign in with emailed credentials to check announcements, monthly dues and their registered household, vehicle and pet records.</p>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <section id="stack" class="section section-brand" aria-labelledby="stack-title">
-            <div class="wrap">
-                <p class="kicker">Stack</p>
-                <h2 id="stack-title">What it's built with</h2>
-                <ul class="tags">
-                    <li>Nuxt</li><li>Vue</li><li>Tailwind CSS</li><li>Pinia</li><li>NestJS</li><li>Prisma</li><li>PostgreSQL</li><li>Socket.IO</li>
-                </ul>
-            </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <div class="wrap footer-inner">
-            <p><strong>CHARMS</strong> · A project by Sharina Adem</p>
-            <a href="https://sharinaadem.github.io/personal-portfolio/#projects">Back to portfolio</a>
-        </div>
-    </footer>
+  <footer class="end">
+    <div class="wrap">
+      <h2>Built with</h2>
+      <p class="stack">Nuxt, Vue, Tailwind CSS, Pinia, NestJS, Prisma, PostgreSQL and Socket.IO</p>
+      <nav aria-label="More projects"><a href="https://sharinaadem.dev/#work">Made by Sharina Adem</a><a href="../tambong/">Next project: Tambong</a></nav>
+    </div>
+  </footer>
 </body>
 </html>

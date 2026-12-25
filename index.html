@@ -1,36 +1,35 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Project Showcase · Sharina Adem</title>
-    <meta name="description" content="Landing pages for Sharina Adem's projects: Sulti, Handum, CHARMS and Tambong.">
-    <style>
-        * { box-sizing: border-box; margin: 0; padding: 0; }
-        body { font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif; background: #f5f1e6; color: #232620; line-height: 1.6; }
-        main { width: min(100% - 2.5rem, 960px); margin: 0 auto; padding: 4rem 0; }
-        h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.1; margin-bottom: 0.75rem; }
-        .lead { color: #5f5a52; margin-bottom: 2.5rem; }
-        ul { list-style: none; display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
-        a.card { display: block; background: #ffffff; border: 1px solid #e6dfcf; border-radius: 12px; padding: 1.5rem; text-decoration: none; color: inherit; }
-        a.card:hover { border-color: #833030; }
-        a.card:focus-visible { outline: 3px solid #833030; outline-offset: 3px; }
-        a.card strong { display: block; font-size: 1.25rem; color: #833030; }
-        .back { display: inline-block; margin-top: 2.5rem; color: #833030; font-weight: 600; }
-        @media (max-width: 640px) { ul { grid-template-columns: 1fr; } }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects by Sharina Adem</title>
+  <meta name="description" content="A closer look at CHARMS, Tambong, Sulti and Handum, built by Sharina Adem.">
+  <link rel="icon" href="https://sharinaadem.dev/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="base.css">
+  <style>
+    :root { --bg: #fff; --ink: #2a2730; --soft: #6f6b75; --line: #dddae3; --focus: #2a2730; --head: "Adem Soft"; --text: "Figtree"; }
+    main { max-width: 688px; margin: 0 auto; padding: 72px 24px; }
+    h1, h2 { font-weight: 400; line-height: 1.3; }
+    h1 { font-size: 34px; }
+    h2 { font-size: 24px; }
+    ul { margin: 32px 0; border-top: 1px solid var(--line); }
+    li a { display: block; padding: 22px 0; border-bottom: 1px solid var(--line); text-decoration: none; transition: opacity 0.2s ease; }
+    li a:hover { opacity: 0.6; }
+    li p { color: var(--soft); }
+    .back { text-decoration-color: currentColor; }
+  </style>
 </head>
 <body>
-    <main>
-        <h1>Project Showcase</h1>
-        <p class="lead">Landing pages for projects by Sharina Adem.</p>
-        <ul>
-            <li><a class="card" href="sulti/"><strong>Sulti</strong>Pitch practice for student founders</a></li>
-            <li><a class="card" href="handum/"><strong>Handum</strong>Your 2026 Gallery Wrapped</a></li>
-            <li><a class="card" href="charms/"><strong>CHARMS</strong>Community and homeowner association records</a></li>
-            <li><a class="card" href="tambong/"><strong>Tambong</strong>University attendance platform</a></li>
-        </ul>
-        <a class="back" href="https://sharinaadem.github.io/personal-portfolio/#projects">Back to portfolio</a>
-    </main>
+  <main>
+    <h1>Projects</h1>
+    <ul>
+      <li><a href="charms/"><h2>CHARMS</h2><p>One trusted record for a homeowners association.</p></a></li>
+      <li><a href="tambong/"><h2>Tambong</h2><p>QR check-in for big campus events.</p></a></li>
+      <li><a href="sulti/"><h2>Sulti</h2><p>Pitch practice with feedback.</p></a></li>
+      <li><a href="handum/"><h2>Handum</h2><p>A year of photos as one shareable recap.</p></a></li>
+    </ul>
+    <a class="back" href="https://sharinaadem.dev/">Go to sharinaadem.dev</a>
+  </main>
 </body>
 </html>

@@ -1,131 +1,92 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sulti · Pitch practice for student founders</title>
-    <meta name="description" content="Sulti keeps a startup's pitch materials, script and pitch coach in one workspace. A project by Sharina Adem, in development.">
-    <link rel="icon" href="assets/sulti-mark-128.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sulti, pitch practice for student founders</title>
+  <meta name="description" content="Sulti listens to a practice pitch and counts the time, pace and filler words, then asks what a judge would. A project by Sharina Adem.">
+  <meta property="og:title" content="Sulti, pitch practice for student founders">
+  <meta property="og:image" content="https://sharinaadem.github.io/project-showcase/sulti/assets/report.webp">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="assets/sulti-mark-128.png">
+  <link rel="stylesheet" href="../base.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header class="topbar">
-        <div class="wrap topbar-inner">
-            <a href="#top" class="brand" aria-label="Sulti home">
-                <img src="assets/sulti-mark-128.png" alt="" width="36" height="36">
-                <span>sulti</span>
-            </a>
-            <nav aria-label="Page sections">
-                <ul class="nav-links">
-                    <li><a href="#features">Features</a></li>
-                    <li><a href="#how">How it works</a></li>
-                    <li><a href="#trust">Trust</a></li>
-                    <li><a href="#stack">Stack</a></li>
-                </ul>
-            </nav>
-            <a class="btn btn-outline btn-small" href="https://sharinaadem.github.io/personal-portfolio/#projects">Portfolio</a>
+  <header class="wrap top">
+    <a href="./" class="logo"><img src="assets/sulti-mark-128.png" alt="" width="34" height="34">sulti</a>
+    <a class="back" href="https://sharinaadem.dev/#work">All work</a>
+  </header>
+
+  <main>
+    <section class="wrap hero">
+      <h1>Pitch practice that counts every um</h1>
+      <p>For student founders. Record a run, see what slipped in, try again.</p>
+      <div class="take">
+        <p id="speech"><mark>Um,</mark> every season, small rice farmers in our town lose a big part of their harvest because they, <mark>like,</mark> can’t spot pest damage early. TanimTrack is a simple phone app that, <mark>you know,</mark> photographs a leaf and flags the pest in seconds. <mark>Uh,</mark> we are asking for a small grant.</p>
+        <div>
+          <p><b id="count">4</b> filler words</p>
+          <button type="button" id="again">Count again</button>
         </div>
-    </header>
+      </div>
+      <p class="sample">A made-up pitch. Sulti also catches Taglish and Bisaya fillers such as ano, parang and kanang. In development, not online yet.</p>
+    </section>
 
-    <main id="top">
-        <section class="hero" aria-labelledby="hero-title">
-            <div class="wrap hero-inner">
-                <div class="hero-copy">
-                    <p class="chip">In development · Pitch practice</p>
-                    <h1 id="hero-title">Your startup's materials, script, and pitch coach, in one workspace.</h1>
-                    <p class="lead">For college student founders getting ready for pitch competitions, demo days and capstone panels.</p>
-                    <div class="actions">
-                        <a class="btn btn-primary" href="#features">See the features <span aria-hidden="true">→</span></a>
-                        <a class="btn btn-ghost" href="#how">How it judges</a>
-                    </div>
-                    <p class="facts">Desktop web and installable PWA · Fillers counted in English, Taglish and Bisaya · Not deployed yet</p>
-                </div>
-                <div class="hero-art">
-                    <img src="assets/sulti-mark.png" alt="Sulti logo: a microphone with blue sound waves" width="360" height="360">
-                </div>
-            </div>
-        </section>
+    <section class="wrap steps">
+      <article>
+        <div><h2>Write it from what you already have</h2><p>Upload your deck and notes. Script Coach drafts a pitch that fits the event’s time limit and shows the source behind each part.</p></div>
+        <img src="assets/script.webp" width="1566" height="1050" loading="lazy" alt="Script Coach: a hook and problem section beside an estimated time of 4:28 out of 5:00.">
+      </article>
+      <article>
+        <div><h2>Record it and see the numbers</h2><p>Time, pace, fillers and the key points you skipped, with three fixes for the next take.</p></div>
+        <img src="assets/report.webp" width="1566" height="600" loading="lazy" alt="Delivery report with a score of 74: 4:01 of 5:00, 115 words per minute, 7 fillers and 13 of 18 key points.">
+      </article>
+      <article class="judge">
+        <div><h2>Face the judge before the judge</h2><p>An investor, technical or academic panel asks about your own materials. Every answer gets a score and a stronger version.</p></div>
+        <img src="assets/judge.webp" width="780" height="1230" loading="lazy" alt="Judge Q and A on a phone. The investor asks: How accurate is the pest detection today, and how did you measure it?">
+      </article>
+      <p class="sample">Screens show sample data.</p>
+    </section>
 
-        <section id="features" class="section" aria-labelledby="features-title">
-            <div class="wrap">
-                <p class="kicker">Features</p>
-                <h2 id="features-title">From your materials to a practised pitch</h2>
-                <div class="grid">
-                    <article class="card">
-                        <h3>Workspaces</h3>
-                        <p>One per startup: upload PDF, DOCX or PPTX materials, paste text, and set up each event with its time limit, format and judging criteria.</p>
-                    </article>
-                    <article class="card">
-                        <h3>Startup Brief</h3>
-                        <p>Eight fields pulled from your materials, each citing its source. When something isn't there, it says "Not found in materials" instead of guessing.</p>
-                    </article>
-                    <article class="card">
-                        <h3>Script Coach</h3>
-                        <p>Drafts a pitch script from your own materials, fitted to the event's time limit. Rewrite any section in one click and see which source each claim came from.</p>
-                    </article>
-                    <article class="card">
-                        <h3>Voice Delivery Feedback</h3>
-                        <p>Record a full run in your browser. Get your time, pace, filler words and skipped key points, plus the top 3 fixes for your next take.</p>
-                    </article>
-                    <article class="card">
-                        <h3>AI Judge Q&amp;A</h3>
-                        <p>Practise against an investor, technical or academic panel. Questions come from your materials, and every answer gets a score and a stronger version.</p>
-                    </article>
-                    <article class="card">
-                        <h3>Progress</h3>
-                        <p>Charts for each metric, readiness for each event, and a recommended next practice on your home dashboard.</p>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <section id="how" class="section section-tint" aria-labelledby="how-title">
-            <div class="wrap split">
-                <div>
-                    <p class="kicker">How it judges</p>
-                    <h2 id="how-title">Code counts, the AI judges</h2>
-                    <p>Time, pace, fillers, pauses and section timing are computed in code. The AI only labels and gives feedback, and code checks its labels.</p>
-                </div>
-                <ol class="steps">
-                    <li><span class="step-no">1</span><div><h3>Add your materials</h3><p>Upload decks and documents, or import them, into the startup's workspace.</p></div></li>
-                    <li><span class="step-no">2</span><div><h3>Draft the script</h3><p>Get a grounded eight-section draft sized to your event and your pace.</p></div></li>
-                    <li><span class="step-no">3</span><div><h3>Practise and review</h3><p>Record, correct the transcript, then read your report and face the judge.</p></div></li>
-                </ol>
-            </div>
-        </section>
-
-        <section id="trust" class="section" aria-labelledby="trust-title">
-            <div class="wrap">
-                <p class="kicker">Trust</p>
-                <h2 id="trust-title">Built to keep pitch work private</h2>
-                <ul class="checks">
-                    <li>Row-level security on every table, tested</li>
-                    <li>Private storage with signed links</li>
-                    <li>Recording audio deleted after 30 days</li>
-                    <li>Daily AI limits and a mock AI mode for testing</li>
-                </ul>
-            </div>
-        </section>
-
-        <section id="stack" class="section section-dark" aria-labelledby="stack-title">
-            <div class="wrap">
-                <p class="kicker">Stack</p>
-                <h2 id="stack-title">What it's built with</h2>
-                <ul class="tags">
-                    <li>Next.js</li><li>TypeScript</li><li>Tailwind CSS</li><li>Supabase</li><li>PostgreSQL</li><li>Gemini API</li><li>PWA</li>
-                </ul>
-            </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <div class="wrap footer-inner">
-            <p><strong>sulti</strong> · A project by Sharina Adem</p>
-            <a href="https://sharinaadem.github.io/personal-portfolio/#projects">Back to portfolio</a>
+    <section class="split" aria-labelledby="split">
+      <div class="wrap">
+        <h2 id="split">Code counts, AI judges</h2>
+        <p>AI can miscount, so Sulti never asks it to. Code also checks the AI’s labels.</p>
+        <div>
+          <div><h3>Counted by code</h3><ul><li>Time</li><li>Pace</li><li>Filler words</li><li>Pauses</li></ul></div>
+          <div><h3>Judged by AI</h3><ul><li>Key points covered</li><li>Three fixes</li><li>Judge questions</li><li>Answer scores</li></ul></div>
         </div>
-    </footer>
+        <p>Pitches stay private to their owner. Recordings are deleted after 30 days.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="end">
+    <div class="wrap">
+      <h2>Built with</h2>
+      <p class="stack">Next.js, TypeScript, Tailwind CSS, Supabase, PostgreSQL and the Gemini API. Installs on phones as a web app.</p>
+      <nav aria-label="More projects"><a href="https://sharinaadem.dev/#work">Made by Sharina Adem</a><a href="../handum/">Next project: Handum</a></nav>
+    </div>
+  </footer>
+
+  <script>
+    // The fillers light up one by one, in the order they are said.
+    const marks = [...document.querySelectorAll("#speech mark")];
+    const count = document.getElementById("count");
+    const still = matchMedia("(prefers-reduced-motion: reduce)");
+    let timers = [];
+    function play() {
+      timers.forEach(clearTimeout);
+      if (still.matches) return;
+      marks.forEach((m) => m.classList.add("wait"));
+      count.textContent = "0";
+      timers = marks.map((m, i) => setTimeout(() => {
+        m.classList.remove("wait");
+        count.textContent = String(i + 1);
+      }, 500 + i * 520));
+    }
+    document.getElementById("again").addEventListener("click", play);
+    play();
+  </script>
 </body>
 </html>
